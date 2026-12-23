@@ -18,3 +18,19 @@ Guia prático de boas práticas de segurança digital para contas, dispositivos 
 ## 4. Rede e Backup
 - **Wi-Fi protegido:** Evite redes Wi-Fi abertas sem criptografia para acessar contas sensíveis; se precisar usar, utilize recursos seguros adequados ao contexto.
 - **Cópia de segurança (Backup):** Mantenha backups periódicos de arquivos importantes em mais de um local (ex.: armazenamento em nuvem e mídia externa).
+
+# Checklist de Segurança Básica
+
+Guia prático de boas práticas de segurança digital para contas, dispositivos e pequenas redes domésticas ou de pequenos ambientes.
+
+## 📌 Objetivo
+Consolidar medidas fundamentais de prevenção e redução de riscos digitais em um formato simples de consultar e aplicar.
+
+## 🛡️ O que está coberto
+- **Contas e Autenticação:** senhas longas e únicas, além de autenticação multifator (MFA).
+- **Atualizações e Dispositivos:** atualização de sistemas e programas, uso de contas padrão no dia a dia.
+- **Prevenção a Phishing:** verificação de remetentes, links e confirmação por canais oficiais.
+- **Rede e Backup:** cuidado com redes abertas e rotina de cópia de segurança.
+
+## 📚 O que aprendi
+Organização de conceitos de segurança da informação em controles práticos e comunicação técnica clara.
